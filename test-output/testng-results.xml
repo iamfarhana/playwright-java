@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-04T10:46:45 IST" name="Default suite" finished-at="2026-02-04T10:47:15 IST" duration-ms="30518">
+    <groups>
+    </groups>
+    <test started-at="2026-02-04T10:46:45 IST" name="Default test" finished-at="2026-02-04T10:47:15 IST" duration-ms="30518">
+      <class name="Basic_Programs.login_logout_TestNG">
+        <test-method signature="LoginTest()[pri:0, instance:Basic_Programs.login_logout_TestNG@10e31a9a]" started-at="2026-02-04T10:46:45 IST" name="LoginTest" finished-at="2026-02-04T10:47:15 IST" duration-ms="30396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+      </class> <!-- Basic_Programs.login_logout_TestNG -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

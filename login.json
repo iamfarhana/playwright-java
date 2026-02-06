@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://www.saucedemo.com",
+      "localStorage": [
+        {
+          "name": "backtrace-guid",
+          "value": "16a80a1c-686e-4eee-9cd1-3cad52ac8c56"
+        },
+        {
+          "name": "backtrace-last-active",
+          "value": "1770304542615"
+        }
+      ]
+    }
+  ]
+}
